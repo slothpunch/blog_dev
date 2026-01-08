@@ -1,0 +1,4 @@
+baseURL = 'https://slothpunch.github.io/'
+languageCode = 'en-us'
+title = 'Slothpunch Blog'
+theme = 'hugo-book'

@@ -1,0 +1,4 @@
+[submodule "slothblog/public"]
+	path = slothblog/public
+	url = https://github.com/slothpunch/slothpunch.github.io.git
+	branch = main
